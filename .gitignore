@@ -1,0 +1,18 @@
+# Build outputs
+*.exe
+*.o
+*.obj
+*.out
+
+# Logs
+build_log.txt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+
+# Python cache (report generator)
+__pycache__/
+*.pyc
