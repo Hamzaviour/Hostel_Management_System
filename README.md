@@ -9,11 +9,9 @@ A console-based **Hostel Management System** in C with role-based access (Admin 
 
 ## Authors
 
-| Name | Roll Number |
-|------|-------------|
-| Ch Hamza Younas | L1F23BAI0089 |
-
-**Submitted to:** Ma'am Khadija
+| Name |
+|------|
+| Ch Hamza Younas
 
 ---
 
